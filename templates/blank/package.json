@@ -25,11 +25,11 @@
     "cross-env": "^7.0.3",
     "dotenv": "16.4.7",
     "graphql": "^16.8.1",
-    "next": "16.2.1",
+    "next": "16.2.11",
     "payload": "workspace:*",
     "react": "19.2.4",
     "react-dom": "19.2.4",
-    "sharp": "0.34.2"
+    "sharp": "0.35.0"
   },
   "devDependencies": {
     "@playwright/test": "1.58.2",
